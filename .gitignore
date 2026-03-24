@@ -1,0 +1,19 @@
+# Maven
+/target/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# IDE
+*.swp
+*~
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+logs/
